@@ -2,14 +2,16 @@
 
 Carry a conversation from ChatGPT, Claude, or Gemini into a new chat. Open the extension on the conversation you want to keep, choose how much context to carry forward, and paste the handoff into your next chat.
 
-**Chrome 120 or later · Version 0.2.1**  
-[Download Context Bridge for Chrome (.zip)](https://github.com/Oun-7/context-bridge-releases/releases/download/v0.2.1/context-bridge-0.2.1.zip)
+**Chrome 120 or later · Version 0.2.2**  
+[Download Context Bridge for Chrome (.zip)](https://github.com/Oun-7/context-bridge-releases/releases/download/v0.2.2/context-bridge-0.2.2.zip)
 
-**AI Summary is under construction and is not currently usable.** Use **Raw** or **Optimized** to create a handoff in version 0.2.1. Both work locally without an API key.
+**AI Summary is under construction and is not currently usable.** Use **Raw** or **Optimized** to create a handoff in version 0.2.2. Both work locally without an API key.
+
+In v0.2.2, Settings validates the custom endpoint as a URL and announces API permission changes to screen readers.
 
 ## Install in Chrome
 
-1. Download **context-bridge-0.2.1.zip** using the link above or the named asset on the release page.
+1. Download **context-bridge-0.2.2.zip** using the link above or the named asset on the release page.
 2. Extract the entire ZIP into a permanent folder, such as `Documents/Context Bridge`. Open the folder and locate `manifest.json` at its top level.
 3. In Chrome, open `chrome://extensions` and turn on **Developer mode**.
 4. Click **Load unpacked** and select the extracted folder containing `manifest.json`. Chrome will show a **Context Bridge** card. Keep that folder in place while the extension is installed.
@@ -26,7 +28,7 @@ The ZIP contains the manifest, popup and settings pages, background worker, capt
 
 ## Implemented and working
 
-| Feature | What you can do in 0.2.1 |
+| Feature | What you can do in 0.2.2 |
 | --- | --- |
 | Conversation capture | Capture the loaded branch on ChatGPT, Claude, or Gemini. The handoff keeps speaker order and visible code. Earlier unloaded messages, attachment contents, and alternate branches are outside the capture. |
 | Raw and Optimized | Export locally without an API key. Optimized removes extra whitespace outside code. In Settings, you can also choose to shorten long code blocks with an omission marker. |
